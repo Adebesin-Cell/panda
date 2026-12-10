@@ -6,6 +6,7 @@ on:
       - v2
     paths:
       - '.github/workflows/watch.yml'
+      - '.github/composite-actions/install/**'
       - 'packages/cli/src/watch.ts'
       - 'packages/cli/__tests__/watch-native.test.ts'
       - 'pnpm-lock.yaml'
@@ -14,6 +15,7 @@ on:
       - v2
     paths:
       - '.github/workflows/watch.yml'
+      - '.github/composite-actions/install/**'
       - 'packages/cli/src/watch.ts'
       - 'packages/cli/__tests__/watch-native.test.ts'
       - 'pnpm-lock.yaml'
